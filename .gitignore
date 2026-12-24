@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+reports/
+TASKS.md
+Job_Match_and_Interview.md
